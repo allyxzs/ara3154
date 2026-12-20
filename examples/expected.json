@@ -1,0 +1,19 @@
+[
+  {
+    "sku": "X",
+    "from": "A",
+    "to": "B",
+    "units": 3
+  },
+  {
+    "sku": "X",
+    "from": "A",
+    "to": "C",
+    "units": 2
+  },
+  {
+    "sku": "X",
+    "depot": "C",
+    "unfilled": 1
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "sku": "X",
+      "depot": "A",
+      "stock": 8,
+      "target": 3
+    },
+    {
+      "sku": "X",
+      "depot": "B",
+      "stock": 1,
+      "target": 4
+    },
+    {
+      "sku": "X",
+      "depot": "C",
+      "stock": 0,
+      "target": 3
+    }
+  ]
+}
